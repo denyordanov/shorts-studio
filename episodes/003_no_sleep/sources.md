@@ -1,0 +1,5 @@
+- Randy Gardner, 1963/64, 264 hours, stopped at 65, slept 14 hours, pinball on day ten: https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment and https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record
+- Brain "catnapping": Bruce McAllister to the BBC, via https://www.mamamia.com.au/sleep-deprivation-2/amp/
+- Rats, 11 to 32 days: https://pubmed.ncbi.nlm.nih.gov/2928622/
+- Guinness stopped in 1997: https://www.audacy.com/wwl/news/national/what-researchers-learned-from-a-guy-who-stayed-awake-for-11-days
+- 24 hours awake compared to 0.10% blood alcohol: CDC / NIOSH

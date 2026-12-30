@@ -1,0 +1,5 @@
+- 38 minutes instead of 42: Klotz, "The Gravity Tunnel in a Non-Uniform Earth", https://arxiv.org/abs/1308.1342
+- Over 17,000 mph, grab the edge or fall back: https://www.livescience.com/50312-how-long-to-fall-through-earth.html
+- Kola borehole, 7.5 miles, under 0.2% of the radius: https://quickanddirtytips.com/?p=58449
+- 1901 Tamarack mine balls never reached the bottom: https://www.mtu.edu/physics/department/history/1901-1916/
+- Air as thick as water within 100 miles: own estimate from pressure doubling about every 3.5 miles (constant temperature)
