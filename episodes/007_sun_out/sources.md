@@ -1,0 +1,4 @@
+- 8 min 20 s, gravity too, Moon goes dark, planets fly off in a straight line, vent life survives: https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished
+- 0 F in a week, -100 F in a year, trees for decades, ice insulating the ocean, Iceland 87% geothermal: https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/
+- Jupiter visible about an hour longer: own calculation (light Sun to Jupiter to Earth takes about 80 to 95 minutes)
+- 67,000 mph: Earth's orbital speed, general knowledge

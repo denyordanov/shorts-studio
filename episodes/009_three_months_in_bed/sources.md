@@ -1,0 +1,6 @@
+- $18,000, 70 days, lost about 20% of blood volume, pulse 150 to 70 around minute eight: https://www.vice.com/en/article/nasa-patient-8179-200/
+- Spine lengthening in bed rest: https://space.blog.gov.uk/2016/04/20/bed-rest/
+- "Puffy-head, bird-legs": https://www.nasa.gov/hrp/bedrest-faqs/
+- Heart, muscle and bone shrinking: https://utswmed.org/medblog/research-exercise-heart-health/
+- Dallas 1966, 27% in 3 weeks against 12% in 30 years: https://pmc.ncbi.nlm.nih.gov/articles/PMC6814251/
+- 8 weeks of training more than reversed it: https://www.health.harvard.edu/staying-healthy/exercise-and-aging-can-you-walk-away-from-father-time

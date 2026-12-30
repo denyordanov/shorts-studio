@@ -1,0 +1,6 @@
+- 5x the Sun's surface, 50,000 F, about 90% survive: https://www.outsideonline.com/outdoor-adventure/exploration-survival/body-electric/ ; 74% long-term problems: https://www.iflscience.com/what-happens-to-your-body-when-you-get-struck-by-lightning-75239
+- Fraction of a millisecond, mostly outer skin, legs paralyzed and blue for a while: https://www.msdmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries
+- 10 or more miles from the storm, clear skies: https://www.merckmanuals.com/professional/injuries-poisoning/electrical-and-lightning-injuries/lightning-injuries
+- Sweat to steam: https://allthatsinteresting.com/effects-of-a-lightning-strike ; shoes thrown off: https://www.ripleys.com/stories/what-happens-to-your-body-when-youre-struck-by-lightning
+- Lichtenberg figures gone in two days, Roy Sullivan, seven strikes, hair on fire: https://www.livescience.com/health/what-happens-if-you-get-struck-by-lightning-and-survive and https://www.yahoo.com/video/survivors-describe-feels-struck-lightning-184501026.html
+- Current sliding over the skin (flashover): general knowledge
