@@ -74,7 +74,7 @@ def s_fair(cv,t):
     for y in range(600,960,44): cv.drawLine(180,y-10,300,y-26,P('#8a7a58',.7,stroke=6)); cv.drawLine(780,y-26,900,y-10,P('#8a7a58',.7,stroke=6))
     cv.restore()
     person(cv,860,1262,360,'front',t,look=-2+math.sin(t*3)); r=back(pr(t,g("H2")+3.4,g("H2")+3.8))
-    if r>0: cv.save(); cv.translate(330,470); cv.rotate(8*math.sin(t*4)); cv.scale(r,r); cv.drawPath(poly([(-36,40),(-52,170),(-22,146),(-2,176),(2,46)]),P('#2b5f9e')); cv.drawPath(poly([(36,40),(52,170),(22,146),(2,176),(-2,46)]),P('#34699f')); [cv.drawCircle(58*math.cos(i*math.pi/6),58*math.sin(i*math.pi/6),20,P('#3B7CC4')) for i in range(12)]; cv.drawCircle(0,0,52,P('#FFE8A8')); text(cv,"1ST",0,20,'bc9',56,'#2b5f9e',al='c'); cv.restore()
+    if r>0: cv.save(); cv.translate(235,505); cv.rotate(8*math.sin(t*4)); cv.scale(r,r); cv.drawPath(poly([(-36,40),(-52,170),(-22,146),(-2,176),(2,46)]),P('#2b5f9e')); cv.drawPath(poly([(36,40),(52,170),(22,146),(2,176),(-2,46)]),P('#34699f')); [cv.drawCircle(58*math.cos(i*math.pi/6),58*math.sin(i*math.pi/6),20,P('#3B7CC4')) for i in range(12)]; cv.drawCircle(0,0,52,P('#FFE8A8')); text(cv,"1ST",0,20,'bc9',56,'#2b5f9e',al='c'); cv.restore()
     cv.drawRect(R(0,0,W,H),P('#b5782a',.10)); hud(cv,"SAN DIEGO","1963",t,at=g("H2"))
 def s_drive(cv,t):
     u=t-g("A1"); sw=math.sin(u*2.1)*170*min(1,u)+math.sin(u*5.3)*24; tilt=5*math.sin(u*2.1+.5)
