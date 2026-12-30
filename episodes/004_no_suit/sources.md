@@ -1,0 +1,5 @@
+- Conscious about 10 to 15 seconds, survivable up to about 90, no freezing or exploding: https://aerospaceweb.org/question/atmosphere/q0291.shtml
+- Jim LeBlanc, NASA Houston, Dec 14 1966, saliva boiling, 87 seconds: https://www.guinnessworldrecords.com/world-records/447311-highest-equivalent-altitude-exposure-survived
+- Don't hold your breath: https://scientificamerican.com/article/survival-in-space-unprotected-possible
+- Joe Kittinger, Aug 16 1960, hand twice its size, jumped anyway: https://airandspace.si.edu/air-and-space-quarterly/summer-2023/space-jumper
+- Ed White's glove, Gemini 4, 1965: https://www.space.com/29556-first-american-spacewalk-five-facts.html (the page does not say how it ended; burning up is what happens to anything left in an orbit that low)

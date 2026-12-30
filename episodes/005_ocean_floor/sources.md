@@ -1,0 +1,8 @@
+- Floating flips to sinking, about 40 to 65 feet, varies per person: https://www.ladbible.com/entertainment/netflix/freediving-float-sea-netflix-deepest-breath-012698-20240918 and https://the42.ie/1446740
+- Lungs about the size of a soda bottle at 70 m: https://www.sciencenews.org/article/freediving-physical-mental-limits-risks
+- 76% of animals in the water make light (Monterey Bay, surface to 4,000 m): https://pmc.ncbi.nlm.nih.gov/articles/PMC5379559/
+- Deepest fish on video, 27,349 ft: https://www.nbcnews.com/news/world/deepest-ever-fish-filmed-japan-scientists-rcna77858
+- Bottom 35,850 ft, first dive 1960, plastic bag, 50 jumbo jets: https://bbc.in/2WIgyP8
+- Body would not be flattened: https://www.worldatlas.com/oceans/how-long-would-it-take-to-sink-to-the-ocean-floor.html
+- Whales and ships heard at the bottom, 2015: https://www.noaa.gov/media-release/seven-miles-deep-ocean-is-still-noisy-place
+- Titanic depth 12,500 ft and last sunlight about 3,300 ft: general knowledge

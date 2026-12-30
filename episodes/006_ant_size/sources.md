@@ -1,0 +1,5 @@
+- Falling, water, the cliff comparison: J.B.S. Haldane, On Being the Right Size, 1926, https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html
+- Heat loss, eating your own weight daily: https://magazine.uchicago.edu/9612/9612LaBarbera2.html
+- Voice too high, eyes useless: https://gizmodo.com/why-a-shrink-ray-would-also-be-a-death-ray-1784342370
+- Cats hear to 85 kHz: https://pubmed.ncbi.nlm.nih.gov/4066516/ ; dogs to about 45 kHz: https://www.aol.com/lifestyle/5-weird-sounds-only-cat-213100318.html
+- Own scaling estimates for a 5 mm tall person: about 2 mg, strength to weight up about 300 times, voice about 50 kHz. Raindrop 2 mm wide: about 4 mg.

@@ -52,14 +52,14 @@ def text(cv,s,x,y,n='bc9',size=60,c='#ffffff',a=1,al='l',sh=0,track=0):
 def glow(cv,x,y,r,c,a): cv.drawCircle(x,y,r,P(c,1,shader=rad((x,y),r,[ci(c,a),ci(c,a*.35),ci(c,0)],[0,.4,1])))
 # ---------------- the recurring character: yellow raincoat ----------------
 Y='#FFC629'; YD='#E09A12'; YL='#FFE07A'; SK='#F0B48C'; NV='#1D2A38'
-def person(cv,x,y,h,view='back',t=0,walk=0,look=0,dark=0,hold=False,a=1):
+def person(cv,x,y,h,view='back',t=0,walk=0,look=0,dark=0,hold=False,a=1,sock=0):
     s=h/100; cv.save(); cv.translate(x,y); cv.scale(s,s)
     m=lambda c: mix(c,'#0b1020',dark)
     cv.drawOval(R(-24,-4,48,8),P('#000000',.35,blur=3))
     if view in('back','front'):
         for sx in(-1,1):
             dy=max(0,math.sin(t*8+ (0 if sx<0 else math.pi)))*4*walk
-            rr(cv,sx*9-6,-34-dy,12,32,4,P(m(NV))); rr(cv,sx*9-7,-7-dy,14,8,3,P(m('#8A3B22')))
+            rr(cv,sx*9-6,-34-dy,12,32,4,P(m(NV))); rr(cv,sx*9-7,-7-dy,14,8,3,P(m('#8A3B22'))) if sx!=sock else (rr(cv,sx*9-5.5,-15-dy,11,15.5,3,P(m('#F4F1E6'))),[cv.drawRect(R(sx*9-5.5,-12.5+i*4-dy,11,1.7),P(m('#E2553F'))) for i in(0,1)])
         q=skia.Path(); q.moveTo(-15,-72); q.cubicTo(-21,-70,-22,-40,-24,-24); q.quadTo(0,-19,24,-24); q.cubicTo(22,-40,21,-70,15,-72); q.close()
         cv.drawPath(q,P(m(Y)))
         cv.save(); cv.clipPath(q,True); cv.drawRect(R(6,-80,30,70),P(m(YD),.55)); cv.drawLine(0,-70,0,-20,P(m(YD),.9,stroke=1.2)); cv.restore()

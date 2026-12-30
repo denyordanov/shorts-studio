@@ -19,9 +19,10 @@ def faller(cv,x,y,h,t,rot=0,mood='scared',calm=0,dark=0,tint=None,hide=0):
         cv.drawPath(poly([(sx*13,-26),(ex,ey),(hx_,hy)],False),P(m(Y if sx<0 else YD),stroke=10)); cv.drawCircle(hx_,hy,4.6,P(m(SK)))
     cv.save(); cv.translate(0,-44); cv.drawOval(R(-17,-19,34,36),P(m(Y))); cv.save(); c=skia.Path(); c.addOval(R(-17,-19,34,36)); cv.clipPath(c,True); cv.drawOval(R(5,-22,24,42),P(m(YD),.5)); cv.restore()
     cv.drawOval(R(-12.5,-12,25,26),P(m('#3f2015'))); cv.drawOval(R(-11,-8,22,22),P(m(SK)))
-    for sx in(-1,1): cv.drawOval(R(sx*4.6-3.6,-3.8,7.2,7.6),P(m('#ffffff'))); cv.drawCircle(sx*4.6+.5*math.sin(t*3),.2,1.7,P('#111111')); cv.drawLine(sx*4.6-3,-6.6-(sx*-1.0 if mood=='scared' else 0),sx*4.6+3,-6.6-(sx*1.0 if mood=='scared' else 0),P(m('#3f2015'),stroke=1.5))
+    if mood=='out': [cv.drawArc(R(sx*4.8-3.4,-2.5,6.8,5),10,160,False,P(m('#3f2015'),stroke=1.5)) for sx in(-1,1)]
+    for sx in(() if mood=='out' else (-1,1)): cv.drawOval(R(sx*4.6-3.6,-3.8,7.2,7.6),P(m('#ffffff'))); cv.drawCircle(sx*4.6+.5*math.sin(t*3),.2,1.7,P('#111111')); cv.drawLine(sx*4.6-3,-6.6-(sx*-1.0 if mood=='scared' else 0),sx*4.6+3,-6.6-(sx*1.0 if mood=='scared' else 0),P(m('#3f2015'),stroke=1.5))
     if mood=='scared': cv.drawOval(R(-3.2,6,6.4,5.4+w),P(m('#5a1d18')))
-    elif mood=='wow': cv.drawOval(R(-2,7,4,4),P(m('#5a1d18')))
+    elif mood in('wow','out'): cv.drawOval(R(-2,7,4,4),P(m('#5a1d18')))
     else: cv.drawArc(R(-4,3,8,7),20,140,False,P(m('#5a1d18'),stroke=1.4))
     cv.restore(); cv.restore()
 def main(ep,draw,END,post=None):
