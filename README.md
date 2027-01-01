@@ -14,4 +14,4 @@ Animated "what would happen to you" Shorts, starring the raincoat kid.
 5. No long dashes in titles, captions or descriptions.
 6. Look at frames from the finished file before publishing (colors, text, cut-offs).
 
-Made in advance, waiting for a yes before scheduling: 007 to 013.
+Scheduled through Metricool up to January 5, 2027: 004 to 013.
